@@ -1,0 +1,36 @@
+Add your problem 4 answer here:
+From this video I learned that writing quality code is very important and twelve ways to improve it.
+
+Firstly, you should schedule time to lower your technical debt. Technical debt is something we have
+talked about in class and is something that can quickly build up if we don't allocate time for it.
+
+The second way is to favor high cohesion within our code. Third is to favor loose coupling because tightly
+coupled code makes it hard to extend and test.
+
+Fourth is to program with intention, meaning don't program in desperation because you might not be able
+to understand your own code later on--don't just guess and check, be intentional.
+
+Fifth is to avoid primitive obsession which is where you use basic data types when representing complex
+concepts. Additionally, your code should read like a story and be easy to understand to yourself and others.
+
+This goes on to our sixth way, write clear code, not clever code, otherwise, no one will understand it
+and you'll have a hard time debugging it.
+
+Seventh is to apply Zinsser's Principles on writing. These principles are based on a book that talks about
+how to write non-fiction English better. However, they can also be applied to code. These principles include
+simplicity, clarity, brevity, and humanity.
+
+Eighth is to comment why and not what, so explain why you coded what you did, not exactly what it does. With
+that, you should use meaningful names for variables and methods and such, because the comments would then
+serve as a substitute for bad code which isn't what you want.
+
+Ninth, is to avoid long methods based on its levels of abstraction because they are hard to understand,
+debug, test, etc.
+
+Tenth is to give good meaningful names which was previously mentioned. This is so that you and everyone else
+reading the code can clearly understand what the variables, functions, etc. are for.
+
+Eleventh is to do tactical code reviews, meaning to review the tests before you start writing code. Additionally,
+if you have a bug, you should write a test case for the bug which will then help you solve your issue.
+
+Twelfth is to reduce state and state mutation because that is often the root of many software problems.
